@@ -296,19 +296,19 @@ for (const a of document.querySelectorAll("nav a")) {
 						<ul class="slides" style="max-width:100%;">
 			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Harmony-Waikato.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
-			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/MRH.jpg');background-position-y:0%;max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
+			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/MRH.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
 			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/MMC.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
 			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Vox scaled.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
-			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/The-Usual-Suspects-1-scaled.jpg');background-position-y:0%;max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
+			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/The-Usual-Suspects-1-scaled.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
-			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Four-Square-1-scaled.jpg');background-position-y:0%;max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
+			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Four-Square-1-scaled.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
-			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/REDemption-1-scaled.jpg');background-position-y:0%;max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
+			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/REDemption-1-scaled.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
-			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Belladonna-1-scaled.jpg');background-position-y:0%;max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
+			  <li class="slide-id-3" data-mute="no" data-loop="yes" data-autoplay="no"><div class="background background-image" style="background-image: url('/images/Belladonna-1-scaled.jpg');max-width:100%;height:700px;" data-imgwidth="2000"></div></li><style>
 </style>
 <!--
 <li class="slide-id-4" data-mute="no" data-loop="yes" data-autoplay="no">
@@ -360,7 +360,7 @@ for (const a of document.querySelectorAll("nav a")) {
 
 <!-- Harmony Waikato homepage -->
 
-<style type="text/css">
+<style>
   /* Tweaks to the HarmonySite style */
   h2 {
     margin-top: .5em;
@@ -381,8 +381,15 @@ for (const a of document.querySelectorAll("nav a")) {
   }
 </style>
 
+<style>
+  /* Tweaks to the banner slideshow */
+  #sliders-container [style*=MRH], #sliders-container [style*=The_Usual_Suspects], #sliders-container [style*=Four_Square], #sliders-container [style*=REDemption], #sliders-container [style*=Belladonna] {
+    background-position-y: 0%;
+  }
+</style>
+
 <!-- Custom CSS: Chorus and quartet cards, quartet dialogs. -->
-<style type="text/css">
+<style>
   /*
   Basic card layout. A good reference:
   https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Card
